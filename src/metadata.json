@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "type": "custom",
+      "position": { "x": 100, "y": 50 },
+      "data": { "label": "API Gateway" }
+    },
+    {
+      "id": "2",
+      "type": "custom",
+      "position": { "x": 350, "y": 50 },
+      "data": { "label": "Authentication Service" }
+    },
+    {
+      "id": "3",
+      "type": "custom",
+      "position": { "x": 225, "y": 250 },
+      "data": { "label": "Database" }
+    },
+    {
+      "id": "4",
+      "type": "custom",
+      "position": { "x": 150, "y": 350 },
+      "data": { "label": "User Interface" }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1-2",
+      "source": "1",
+      "target": "2",
+      "type": "smoothstep",
+      "label": "Authorize Request"
+    },
+    {
+      "id": "e2-3",
+      "source": "2",
+      "target": "3",
+      "type": "smoothstep",
+      "label": "Fetch Data"
+    }
+  ]
+}
